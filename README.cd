@@ -1,0 +1,46 @@
+# Checkout Form Validation & Discount System
+
+A complete checkout form with validation and discount code functionality built with vanilla JavaScript.
+
+## Features
+
+### Form Validation
+- ✅ Real-time validation for all form fields
+- ✅ Email format validation
+- ✅ Phone number validation
+- ✅ Credit card validation using Luhn algorithm
+- ✅ Expiry date validation (must be future date)
+- ✅ CVV validation
+- ✅ Required field validation
+- ✅ Visual feedback for valid/invalid fields
+
+### Discount System
+- ✅ Multiple discount codes support
+- ✅ Percentage-based discounts (10%, 15%, 20%)
+- ✅ Fixed amount discounts (free shipping)
+- ✅ Real-time total calculation
+- ✅ Visual feedback for discount application
+- ✅ One-time discount application per session
+
+### User Experience
+- ✅ Responsive design
+- ✅ Success modal after form submission
+- ✅ Clean, modern UI
+- ✅ Accessible form controls
+- ✅ Mobile-friendly layout
+
+## Technologies Used
+
+- HTML5
+- CSS3 (Grid, Flexbox, Custom Properties)
+- Vanilla JavaScript (ES6+)
+- No external dependencies
+
+## Valid Discount Codes
+
+- `SAVE10` - 10% off total
+- `WELCOME15` - 15% off total
+- `SUMMER20` - 20% off total
+- `FREESHIP` - Free shipping ($5.99 off)
+
+## Project Structure
